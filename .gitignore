@@ -1,0 +1,21 @@
+# Local datasets
+chest_Xray/
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model artifacts and experiment outputs
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+runs/
+outputs/
